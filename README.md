@@ -2,7 +2,7 @@
 
 A token for the [GMer project][gmr]
 
-[gmr]: gm.decentralized.win
+[gmr]: https://gm.decentralized.win
 
 ## Dev Documentation
 
