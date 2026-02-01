@@ -1,15 +1,10 @@
-## Foundry
+## GMR - an ERC20 token
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A token for the [GMer project][gmr]
 
-Foundry consists of:
+[gmr]: gm.decentralized.win
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
-
-## Documentation
+## Dev Documentation
 
 https://book.getfoundry.sh/
 
@@ -31,7 +26,7 @@ $ forge test
 
 ```shell
 $ forge fmt
-```
+```p
 
 ### Gas Snapshots
 
